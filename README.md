@@ -22,6 +22,11 @@ A London guide and trip builder. A few hundred recommendations from locals and
 classmates, plus an hour-by-hour week I planned for my dad, wired into a tool
 that builds your itinerary. *(Live site — [source](https://github.com/jareddixon-ai/mind-the-gap))*
 
+**[Agent Insights](https://github.com/jareddixon-ai/agent-insights)**:
+A coaching tool that shows real estate brokerages how well each agent does for
+their clients. Built in Python and runs on fake data for now.
+*([source](https://github.com/jareddixon-ai/agent-insights))*
+
 *More as I build them.*
 
 ## Background
